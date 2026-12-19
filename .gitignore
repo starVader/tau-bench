@@ -1,0 +1,4 @@
+.cache/
+.DS_Store
+**/.venv/
+tau2-bench/data/simulations/
